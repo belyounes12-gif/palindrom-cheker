@@ -1,0 +1,71 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #0a0a23;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  padding: 20px;
+}
+
+.freecodecamp-logo {
+  height: 30px;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.palindrome-div {
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  color: black;
+  box-shadow: 0 6px 6px rgba(0, 0, 0, 0.5);
+}
+
+.palindrome-input {
+  height: 30px;
+  width: 200px;
+  text-align: center;
+  border: none;
+  border-bottom: 2px solid #5a01a7;
+  margin: 20px 0;
+  font-size: 1.2rem;
+}
+
+.palindrome-btn {
+  width: 90px;
+  height: 40px;
+  border: none;
+  background-color: #5a01a7;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 1.4rem;
+}
+
+.palindrome-definition-div {
+  background-color: #00471b;
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 10px;
+}
